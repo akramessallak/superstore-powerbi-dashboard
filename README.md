@@ -12,6 +12,30 @@ An end-to-end Power BI analytics solution featuring a normalized Star Schema dat
 
 ---
 
+## Detailed Business Analysis & Strategic Recommendations
+
+### 1. Root Cause Analysis: Profit Leakage via Uncontrolled Discounting
+While overall company revenue reached **$2.30M**, net profit margins remain compressed at **12.47%** ($286.40K) due to aggressive pricing strategies in specific sub-categories:
+
+* **Severe Margin Erosion:** The **Tables** (-$17.7K net profit) and **Bookcases** (-$3.47K net profit) sub-categories are heavily loss-making. 
+* **The Discount Fallacy:** Data reveals that discounting above **20%** on furniture items fails to generate sufficient volume to offset margin degradation. In many instances, items are being sold below cost of goods sold (COGS) and shipping overhead.
+* **Top Profit Drivers:** Conversely, **Copiers** ($55.6K profit), **Phones** ($44.5K profit), and **Accessories** ($41.9K profit) maintain healthy margins due to lower price sensitivity and controlled promotional strategies.
+
+### 2. Regional Performance & Seasonal Dynamics
+* **Geographic Imbalance:** The **West** ($108.4K profit) and **East** ($91.5K profit) regions generate **69.8%** of total company profits. The **Central** region lags significantly ($39.7K profit) despite reasonable top-line sales, directly tied to higher average discount rates per order.
+* **Q4 Demand Spikes:** Multi-year trend analysis highlights a strong revenue concentration in **November** and **December**, driven by annual corporate budget clear-outs and holiday promotional pushes. **Q1 (Jan–Feb)** experiences predictable cyclical troughs.
+
+### 3. Strategic Recommendations & Financial Impact
+1. **Implement a Strict Discount Cap (15%):**
+   * **Action:** Restrict regional sales reps from applying discretionary discounts above **15%** on Furniture and Office Supplies without managerial sign-off.
+   * **Quantified Impact:** As demonstrated by the custom DAX What-If Simulation, capping discounts at 15% recovers **+$303.35K in net profit**, effectively doubling the organization's current bottom-line earnings without sacrificing market share.
+2. **Re-evaluate Sub-Category Product Mix:**
+   * **Action:** Renegotiate supplier terms or eliminate low-margin SKUs within the **Tables** and **Bookcases** lines. Reallocate marketing budget toward high-margin technology categories (**Copiers**, **Phones**).
+3. **Central Region Pricing Overhaul:**
+   * **Action:** Audit Central region account management practices to realign discounting protocols with the higher-performing West and East models.
+
+---
+
 ##  Project Dashboards
 
 ### 1. Executive Summary & What-If Scenario Analysis
